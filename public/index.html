@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1E4FD8">
+<meta name="color-scheme" content="light">
+<title>ShopSphere | Shop electronics, fashion, footwear and accessories</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<div class="topbar"><div class="wrap"><span>Free delivery on every order · 7-day easy returns</span><span class="hide-sm">Secure checkout · Cash on delivery available</span></div></div>
+<header id="header" class="site-header"></header>
+<main id="app" tabindex="-1"></main>
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <span class="brand"><span class="logo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>ShopSphere</span>
+      <p>A multi-vendor marketplace where independent sellers and shoppers meet. Built as a full-stack capstone with Node.js, Express and MongoDB.</p>
+      <form class="news" data-form="news"><input type="email" placeholder="Your email for offers" aria-label="Email for offers" required><button class="btn btn-primary s">Subscribe</button></form>
+    </div>
+    <div><h4>Shop</h4><button data-act="cat" data-cat="electronics">Electronics</button><button data-act="cat" data-cat="fashion">Fashion</button><button data-act="cat" data-cat="footwear">Footwear</button><button data-act="cat" data-cat="accessories">Accessories</button></div>
+    <div><h4>Account</h4><a href="#orders">My orders</a><a href="#wishlist">Wishlist</a><a href="#auth">Sign in</a><a href="#auth?mode=register">Become a seller</a></div>
+    <div><h4>Our promise</h4><span>Free delivery</span><span>7-day easy returns</span><span>Secure payments</span><span>Real-time stock</span></div>
+  </div>
+  <div class="wrap foot-bar"><span>© 2026 ShopSphere. Web Development 3 capstone project.</span><span>Node.js · Express · MongoDB · JWT</span></div>
+</footer>
+<div id="overlay" class="overlay"></div>
+<div id="toasts" aria-live="polite"></div>
+<noscript><p style="padding:2rem">ShopSphere needs JavaScript enabled.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
