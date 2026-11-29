@@ -112,7 +112,7 @@ ecommerce-capstone/
 
 ### 2. Clone the repository
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Vicky0079/ShopSphere.git
 cd ecommerce-capstone
 ```
 
